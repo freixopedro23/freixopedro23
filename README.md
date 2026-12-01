@@ -1,6 +1,6 @@
 # Pedro Freixo
 
-Payments & KYC Team Lead em iGaming e estudante de Data Science na FIAP. Trabalho com operações de pagamentos desde 2022 e uso dados para monitorar a aprovação de transações, prevenir fraude e acompanhar a performance do time. Aqui ficam meus projetos de dados, feitos com dados públicos e sintéticos.
+Payments & KYC Team Lead e estudante de Data Science na FIAP. Trabalho com operações de pagamentos desde 2022 e uso dados para monitorar a aprovação de transações, prevenir fraude e acompanhar a performance do time. Aqui ficam meus projetos de dados, feitos com dados públicos e sintéticos.
 
 ## Projetos em destaque
 
